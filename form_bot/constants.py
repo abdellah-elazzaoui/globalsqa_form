@@ -1,0 +1,1 @@
+base_link="https://www.globalsqa.com/samplepagetest/"
